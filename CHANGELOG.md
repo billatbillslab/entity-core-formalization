@@ -21,6 +21,8 @@ copy, so between a spec release and a re-validation this repository is *behind o
 
 ## [Unreleased]
 
+## [0.9.0] — 2026-09-21
+
 ### Changed in ways that can break an existing caller
 
 This repository publishes models, not an API. A *caller* here is somebody who runs one of
@@ -1481,6 +1483,12 @@ redundancy is real. It was not, in four places.
 
 ## [0.8.2] — 2026-08-28
 
+> **This section was written and never published.** The release before this one is `0.8.0`,
+> so there is no `0.8.2` to download and no tag to find: everything described below reaches
+> a reader for the first time inside `0.9.0`. The section is kept as written rather than
+> folded upward, because it is the accurate record of when this work happened and of the
+> state the models were in when it did.
+
 **The models now verify protocol 0.8.2.** `spec-data/MODELING-PIN` moved from `v0.8.0` to
 `v0.8.2` as the last step of re-validating every model against the new snapshot and modeling
 the normative surface 0.8.1/0.8.2 added. `make specdrift` reports no drift against the live
@@ -1694,5 +1702,4 @@ reproduces the *named* defect, and cross-engine corroboration where the surface 
 
 - Initial public research-preview release.
 
-[0.8.2]: https://github.com/EntityChurch/entity-core-formalization/releases/tag/v0.8.2
 [0.8.0]: https://github.com/EntityChurch/entity-core-formalization/releases/tag/v0.8.0
